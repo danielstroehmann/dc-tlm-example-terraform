@@ -103,7 +103,7 @@ The `digicert/digicert` provider (v0.1.x) is minimal. Things worth knowing:
 
 | File | Purpose |
 | --- | --- |
-| `install.sh` | Bootstraps an Ubuntu 24.04 host: HashiCorp apt repo, Terraform, nginx, placeholder certificate, `terraform init`, systemd timer |
+| `install.sh` | Bootstraps an Ubuntu 24.04/26.04 host (VM or unprivileged LXC container; 384 MB RAM is enough): HashiCorp apt repo, Terraform, nginx, placeholder certificate, `terraform init`, systemd timer |
 | `configure.sh` | Interactive wizard, writes `terraform.tfvars` (API key entered without echo) |
 | `renew.sh` | Non-interactive `terraform apply`; `--force` renews immediately |
 | `main.tf` | Resources and lifecycle rules |
