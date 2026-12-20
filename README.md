@@ -110,6 +110,7 @@ The `digicert/digicert` provider (v0.1.x) is minimal. Things worth knowing:
 | `variables.tf` | Inputs with validation |
 | `terraform.tfvars.example` | Shape of the generated configuration |
 | `www/index.html` | Demo page written to `/var/www/html/index.html` |
+| `www/favicon.svg`, `www/favicon.ico` | Site icon written next to the page |
 
 `terraform.tfvars`, `terraform.tfstate*` and `.terraform/` are git-ignored.
 

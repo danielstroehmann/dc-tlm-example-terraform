@@ -201,6 +201,19 @@ resource "local_file" "index_html" {
   file_permission = "0644"
 }
 
+# Favicon (SVG + ICO) next to the page, so /favicon.ico never 404s
+resource "local_file" "favicon_svg" {
+  filename        = "/var/www/html/favicon.svg"
+  content         = file("${path.module}/www/favicon.svg")
+  file_permission = "0644"
+}
+
+resource "local_file" "favicon_ico" {
+  filename        = "/var/www/html/favicon.ico"
+  content_base64  = filebase64("${path.module}/www/favicon.ico")
+  file_permission = "0644"
+}
+
 # ── Reload nginx whenever certificate or site change ────────────────────
 resource "terraform_data" "nginx_reload" {
   triggers_replace = [
